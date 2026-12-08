@@ -42,7 +42,7 @@ Track completed problems and revisit important ones during revision.
 ### Arrays & Hashing — 15 Problems
 
 - [✅] 01\. [Two Sum](https://leetcode.com/problems/two-sum/) ⭐
-- [ ] 02\. [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
+- [✅] 02\. [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
 - [ ] 03\. [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)
 - [ ] 04\. [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) ⭐
 - [ ] 05\. [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) ⭐
